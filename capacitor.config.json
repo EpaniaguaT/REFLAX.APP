@@ -1,0 +1,8 @@
+{
+  "appId": "com.mindful.app",
+  "appName": "Mindful",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
